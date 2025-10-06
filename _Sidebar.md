@@ -1,9 +1,9 @@
-# test
+## test
 
-[test page](/0%20test/test.md)
-[test2 page](test2.md)
+* [test page](test)
+* [test2 page](test2)
 
-# Chapter 2
+## Chapter 2
 
-rather
-stuff
+* [bla page](bla)
+* [bla2 page](bla2)
